@@ -1,0 +1,5 @@
+interface:
+  display_name: "UI/UX"
+  short_description: "Clear, purposeful UI with smooth interactions"
+policy:
+  allow_implicit_invocation: false
