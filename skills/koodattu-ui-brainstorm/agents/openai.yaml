@@ -1,0 +1,5 @@
+interface:
+  display_name: "UI Brainstorm"
+  short_description: "Throwaway UI prototypes in many styles, compared side by side"
+policy:
+  allow_implicit_invocation: false

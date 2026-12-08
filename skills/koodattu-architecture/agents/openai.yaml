@@ -1,0 +1,5 @@
+interface:
+  display_name: "Architecture"
+  short_description: "Compare three designs and pick one"
+policy:
+  allow_implicit_invocation: false

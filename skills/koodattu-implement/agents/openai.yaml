@@ -1,0 +1,5 @@
+interface:
+  display_name: "Implement"
+  short_description: "Execute an approved plan slice by slice"
+policy:
+  allow_implicit_invocation: false

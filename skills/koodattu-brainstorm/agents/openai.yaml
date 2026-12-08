@@ -1,0 +1,5 @@
+interface:
+  display_name: "Brainstorm"
+  short_description: "Wide, out-of-the-box ideas from a rough idea"
+policy:
+  allow_implicit_invocation: false

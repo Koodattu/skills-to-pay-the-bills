@@ -1,0 +1,5 @@
+interface:
+  display_name: "Koodattu Skills"
+  short_description: "Write, merge, or audit skills and instruction files"
+policy:
+  allow_implicit_invocation: false

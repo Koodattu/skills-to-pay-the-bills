@@ -1,0 +1,3 @@
+interface:
+  display_name: "Maintenance"
+  short_description: "Simplify, refactor, and upgrade without changing behaviour"

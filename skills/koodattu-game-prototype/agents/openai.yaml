@@ -1,0 +1,5 @@
+interface:
+  display_name: "Game Prototype"
+  short_description: "Pitch or greybox a game idea, then keep, kill, or retune"
+policy:
+  allow_implicit_invocation: false

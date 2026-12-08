@@ -1,0 +1,5 @@
+interface:
+  display_name: "Koodattu Impeccable"
+  short_description: "Impeccable design playbooks, one session, no program"
+policy:
+  allow_implicit_invocation: false

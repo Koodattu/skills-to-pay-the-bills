@@ -1,0 +1,5 @@
+interface:
+  display_name: "Plan"
+  short_description: "Read-only investigation ending in an implementation plan"
+policy:
+  allow_implicit_invocation: false
