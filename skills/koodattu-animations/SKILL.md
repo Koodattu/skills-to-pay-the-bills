@@ -2,7 +2,7 @@
 name: koodattu-animations
 description: Motion in user interfaces, covering whether to animate, easing, duration, springs, enter and exit transitions, gestures, scroll and view transitions, performance, and reduced motion. Use when adding, changing, reviewing, or fixing any animation, transition, hover or press effect, drawer, toast, modal open/close, page transition, drag or swipe gesture, or loading motion, or when a UI feels janky, sluggish, or "not smooth".
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Animations

@@ -10,8 +10,9 @@
 | Modal, drawer, sheet, view transition | 200 to 400 ms |
 | One authored focal entrance (marketing) | 500 to 800 ms |
 
-- Exits are shorter and quieter than entrances (about 150 ms against
-  300 ms): attention is already moving on.
+- Exits are shorter and quieter than entrances, because attention is already
+  moving on: about 20% shorter for a small menu (250 ms in, 200 ms out), down
+  to half for a modal or drawer.
 - Larger distance earns a little more time; frequency earns less.
 - After the first tooltip in a toolbar opens, show the next ones instantly
   with no delay or animation.
@@ -61,4 +62,5 @@ durations across the product so motion feels like one system.
 
 Sources: our backup `emil-review-animations` STANDARDS (Emil Kowalski's
 design engineering guidance) and `make-interfaces-feel-better`;
-pbakaus/impeccable `animate.md` (Apache 2.0). Rewritten.
+pbakaus/impeccable `animate.md` (Apache 2.0); video notes on
+@charles.unemployed (TikTok). Rewritten.

@@ -1,0 +1,5 @@
+interface:
+  display_name: "App Redesign"
+  short_description: "Fix an existing app's flows first, then give it a look of its own"
+policy:
+  allow_implicit_invocation: false
