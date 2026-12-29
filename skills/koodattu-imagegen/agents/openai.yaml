@@ -1,0 +1,3 @@
+interface:
+  display_name: "Image Generation"
+  short_description: "Make and prepare images within the plan's limits"

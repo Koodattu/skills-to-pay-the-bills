@@ -2,7 +2,7 @@
 name: koodattu-verify
 description: Proves a code change works before it is called done, by running it, using it, looking at it, and rereading the diff. Use before saying a task is done, fixed, working, or passing, before handing work back after implementing a feature or fix, after a subagent reports success, and whenever a UI, CLI, API, or script was changed and has not yet been run.
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Verify
@@ -39,8 +39,11 @@ how to write good tests is `koodattu-software-engineering`.
    and what your final message will say, write the list of claims. Each
    gets one check. Add two off-path cases that could break: empty or huge
    input, an error from a dependency, a double submit, a reload mid-flow.
+   Skip those two for a purely visual change: colour, spacing, type, or
+   static layout, with no change to behaviour, data, or logic.
 
-   Done when: every claim and both off-path cases have a planned check.
+   Done when: every claim, and both off-path cases where they apply, has a
+   planned check.
 
 2. **Run the checks** with the project's own commands, choosing by what
    changed:
@@ -57,6 +60,12 @@ how to write good tests is `koodattu-software-engineering`.
    Run each command once after the last edit; rerunning unchanged code adds
    nothing. Read the full output: exit code, failure count, and warnings
    that are new.
+
+   Aim for checks that finish in about a minute. While iterating, check only
+   what the edit could affect, then run the full set once at the end. In
+   scripts you write, wait for a condition instead of a fixed pause, and run
+   independent cases at the same time, except when measuring speed or
+   smoothness.
 
    Done when: every planned check has a result from after the last edit.
 

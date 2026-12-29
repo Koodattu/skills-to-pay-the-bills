@@ -1,0 +1,5 @@
+interface:
+  display_name: "Build"
+  short_description: "Research a software idea, agree a brief, then build it in a loop"
+policy:
+  allow_implicit_invocation: false

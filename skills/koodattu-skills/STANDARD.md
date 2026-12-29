@@ -10,7 +10,7 @@ and Codex.
 
 | Item | Rule |
 |---|---|
-| Folder | Named exactly like `name`. `SKILL.md` required; optional `references/`, `scripts/`, `assets/`, `agents/openai.yaml`. |
+| Folder | Named exactly like `name`. `SKILL.md` and `agents/openai.yaml` required; optional `references/`, `scripts/`, `assets/`. |
 | `name` | 1 to 64 characters: `a-z`, `0-9`, `-`. No leading, trailing, or double hyphen. No `claude` or `anthropic`. Our own skills are `koodattu-<name>`; third-party skills keep a source prefix (`mp-` for Matt Pocock). |
 | `description` | 1 to 1024 characters, third person, no angle brackets. |
 | Version | Under `metadata:` as a quoted string (`version: "1.0.0"`), never top-level. |

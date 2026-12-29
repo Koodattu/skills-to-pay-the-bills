@@ -15,8 +15,8 @@ server. Prefer `127.0.0.1` to `localhost` when a port is ambiguous.
   initial state again.
 - Try the keyboard path: Tab order reaches the control, Enter or Space
   activates it, Escape closes what opened, focus lands somewhere sensible.
-- Spend a minute off the intended path: double click, reload mid-flow, back
-  button, paste long text, submit empty.
+- Unless the change is purely visual, spend a minute off the intended path:
+  double click, reload mid-flow, back button, paste long text, submit empty.
 - Read the console and network panel. New errors, failed requests, and
   warnings your change caused are defects, even if the screen looks right.
 

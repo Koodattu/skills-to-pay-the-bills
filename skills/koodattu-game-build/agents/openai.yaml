@@ -1,0 +1,5 @@
+interface:
+  display_name: "Game Build"
+  short_description: "Research a game idea, agree a brief, then build it in a loop"
+policy:
+  allow_implicit_invocation: false

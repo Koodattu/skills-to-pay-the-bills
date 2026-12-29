@@ -54,6 +54,12 @@ a decision: change it and say why.
   exist because the content has that structure, not as decoration.
 - Before finishing, remove one decorative element.
 
+Make the visuals look better than your first version. Once it works, look at
+the render and do one more pass on its weakest part. On Persuade and
+Experience surfaces, put that effort into the memorable thing: richer
+illustration, texture, depth, or motion. On Operate and Read surfaces, put it
+into spacing, type, and alignment, not decoration.
+
 ## Operate and Read surfaces
 
 Here ambition shows as precision:

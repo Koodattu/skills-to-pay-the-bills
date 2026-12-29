@@ -71,7 +71,7 @@ On RTL-declared pages, each of the following is a signal to verify the rendered 
 
 **Score 0-4**: 0=Desktop-only (breaks on mobile), 1=Major issues (some breakpoints, many failures), 2=Partial (works on mobile, rough edges), 3=Good (responsive, minor touch target or overflow issues), 4=Excellent (fluid, all viewports, proper touch targets, gestures work under touch). On RTL-declared pages, reduce by 1 for pervasive rendered RTL failures
 
-### 5. Implementation Integrity (CRITICAL)
+### 5. Implementation Integrity
 
 Scan the markup and styles against [craft-floor.md](craft-floor.md)'s Refuse list and verify each hit in context. Look for repeated implementation shortcuts, design-system drift, misleading or decorative content, and structure that is interchangeable with an unrelated product. Keep scan hits separate from visual judgment and call out false positives.
 
